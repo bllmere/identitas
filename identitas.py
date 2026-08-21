@@ -1,0 +1,6 @@
+print("\t\t Identitas Mahasiswa")
+print("Nama :   Ardian Maulana Hasyim")
+print("NPM  :   2605060065")
+print("TTL  :   05 Mei 2008")
+print("JK   :   Laki-laki")
+print("Hobi :   Mancing")
